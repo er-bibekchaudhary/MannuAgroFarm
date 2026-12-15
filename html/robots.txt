@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Host: ksmultipurposeagrofarm.com.np
+Sitemap: https://ksmultipurposeagrofarm.com.np/sitemap.xml
